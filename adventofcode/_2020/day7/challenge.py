@@ -23,7 +23,7 @@ def get_num_bags(data):
     rules, bags = format_data(data)
 
     total = 0
-    included_bags, num_bags = run_recursion([BAG_TYPE], bags, rules, total)
+    _included_bags, num_bags = run_recursion([BAG_TYPE], bags, rules, total)
     # print(included_bags)
 
     return num_bags

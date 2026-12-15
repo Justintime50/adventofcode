@@ -27,7 +27,6 @@ def get_answer(data):
         if add_ids:
             ids.append(line.strip())
         else:
-            pass
             ra = line.split("-")
             ranges.append([ra[0], ra[1]])
 

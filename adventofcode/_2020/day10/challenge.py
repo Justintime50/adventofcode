@@ -2,7 +2,7 @@ import os
 
 from adventofcode.utils import open_input
 
-STARTING_JOLTS = int(os.getenv("STARTING_JOLTS", 0))
+STARTING_JOLTS = int(os.getenv("STARTING_JOLTS", "0"))
 
 
 def main():
@@ -57,7 +57,6 @@ def part_2(joltage_list, device_rating):
     #   * https://docs.python.org/3/library/functools.html#functools.lru_cache
     # 3) How do you try all combination? It's not as if you can simply remove the last index alone
     #   * essentially you can check each item added to an array is within 3 of its neighbors
-    pass
 
 
 if __name__ == "__main__":

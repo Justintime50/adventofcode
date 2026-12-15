@@ -88,7 +88,7 @@ def validate_passport_field_data(passport):
         # Check validation against "cm"
         if not 150 <= int(passport["hgt"].replace("cm", "")) <= 193:
             valid_passport = False
-    elif re.match(r"\d+in", passport["hgt"]):
+    elif re.match(r"\d+in", passport["hgt"]):  # noqa: SIM102
         # Check validation against "in"
         if not 59 <= int(passport["hgt"].replace("in", "")) <= 76:
             valid_passport = False

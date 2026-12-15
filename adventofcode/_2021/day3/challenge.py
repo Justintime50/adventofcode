@@ -26,9 +26,7 @@ def calculate_answer1_rating(data: list[str], context: str) -> int:
         ones = bit_group.count("1")
         zeros = bit_group.count("0")
 
-        if ones >= zeros and context == "gamma":
-            most_common_bit_binary_number += "1"
-        elif ones < zeros and context == "epsilon":
+        if ones >= zeros and context == "gamma" or ones < zeros and context == "epsilon":
             most_common_bit_binary_number += "1"
         else:
             most_common_bit_binary_number += "0"

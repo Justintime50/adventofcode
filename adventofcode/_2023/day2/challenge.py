@@ -51,23 +51,21 @@ def get_answer(data, part_2: bool = False):
 
             # part 2
             if part_2:
-                max_red = red if red > max_red else max_red
-                max_green = green if green > max_green else max_green
-                max_blue = blue if blue > max_blue else max_blue
+                max_red = max(max_red, red)
+                max_green = max(max_green, green)
+                max_blue = max(max_blue, blue)
 
             # The criteria for a game to be "possible" needs to be checked each round as the cubes go back in the bag
-            if not part_2:
-                if not red <= 12 or not green <= 13 or not blue <= 14:
-                    game_possible = False
-                    break
+            if not part_2 and (not red <= 12 or not green <= 13 or not blue <= 14):
+                game_possible = False
+                break
 
         power = max_red * max_green * max_blue
         answer += power
 
-        if not part_2:
-            if game_possible:
-                answer += game_index + 1
-                # print(game_index + 1, game)
+        if not part_2 and game_possible:
+            answer += game_index + 1
+            # print(game_index + 1, game)
 
     return answer
 

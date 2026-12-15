@@ -25,9 +25,7 @@ def find_cypher_weakness_part_1(data):
     Find the number which is not the sum of two of the 25 numbers before it
     """
     # Setup the initial preamble
-    preamble = []
-    for number in data[:25]:
-        preamble.append(number)
+    preamble = list(data[:25])
 
     # Sum all pairs in preamble
     for number in data[25:]:

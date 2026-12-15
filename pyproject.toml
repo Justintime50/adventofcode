@@ -14,7 +14,7 @@ urls = { Homepage = "http://github.com/justintime50/adventofcode" }
 optional-dependencies = { dev = [
     "pytest == 9.*",
     "pytest-cov == 7.*",
-    "ruff == 0.14.*",
+    "ruff == 0.17.*",
 ] }
 
 [tool.setuptools.packages.find]
