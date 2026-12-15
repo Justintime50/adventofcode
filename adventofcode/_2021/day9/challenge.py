@@ -33,8 +33,8 @@ def find_lowest_points(data) -> int:
         for point_index, point in enumerate(line):
             up = heightmap[line_index - 1][point_index] if line_index > 0 else edge_num
             down = heightmap[line_index + 1][point_index] if line_index + 1 < len(heightmap) else edge_num
-            left = line[point_index - 1] if point_index > 0 else edge_num
-            right = line[point_index + 1] if point_index + 1 < len(line) else edge_num
+            left = heightmap[line_index][point_index - 1] if point_index > 0 else edge_num
+            right = heightmap[line_index][point_index + 1] if point_index + 1 < len(line) else edge_num
             # print(up, down, left, right, point)
 
             if point < up and point < down and point < left and point < right:

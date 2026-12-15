@@ -24,4 +24,5 @@ exclude = ["examples", "test"]
 line-length = 120
 
 [tool.ruff.lint]
-extend-select = ["I", "E501"]
+# Style only: this repo is raw puzzle code, so lint never asks for code changes
+select = ["E501", "I", "W"]

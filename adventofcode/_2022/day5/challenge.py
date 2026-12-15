@@ -21,7 +21,7 @@ def get_answer(data, part):
     stack = []
     instruction_index_start = 0
     for line_index, line in enumerate(data):
-        stack_depth += 1  # noqa: SIM113
+        stack_depth += 1
         if line == "":  # Separate the instructions from stacks
             instruction_index_start = line_index + 1
             break

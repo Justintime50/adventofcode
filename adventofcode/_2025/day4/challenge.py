@@ -44,9 +44,9 @@ def get_answer(data, num_valid, num_removed, part):
 
             # Check current line
             if char_index == 0:
-                l = False
+                l = False  # noqa
             else:
-                l = line[char_index - 1] == "@"
+                l = line[char_index - 1] == "@"  # noqa
             if char_index + 1 == len(line):
                 r = False
             else:

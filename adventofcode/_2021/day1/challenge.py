@@ -35,9 +35,10 @@ def calculate_depth_increase(data: list, chunk_size: str = 3) -> int:
         chunk_data.append(chunk_sum)
 
     for index, chunk in enumerate(chunk_data):
-        if chunk != chunk_data[-1] and chunk < chunk_data[index + 1]:
-            # print(chunk, chunk_data[index + 1])  # these should increase every time
-            depth_increases += 1
+        if chunk != chunk_data[-1]:
+            if chunk < chunk_data[index + 1]:
+                # print(chunk, chunk_data[index + 1])  # these should increase every time
+                depth_increases += 1
 
     return depth_increases
 
