@@ -14,7 +14,7 @@ urls = { Homepage = "http://github.com/justintime50/adventofcode" }
 optional-dependencies = { dev = [
     "pytest == 9.*",
     "pytest-cov == 7.*",
-    "ruff == 0.14.*",
+    "ruff == 0.17.*",
 ] }
 
 [tool.setuptools.packages.find]
@@ -24,4 +24,5 @@ exclude = ["examples", "test"]
 line-length = 120
 
 [tool.ruff.lint]
-extend-select = ["I", "E501"]
+# Style only: this repo is raw puzzle code, so lint never asks for code changes
+select = ["E501", "I", "W"]
